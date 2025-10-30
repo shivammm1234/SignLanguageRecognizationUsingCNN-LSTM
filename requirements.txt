@@ -1,0 +1,10 @@
+tensorflow
+keras
+mediapipe
+numpy
+opencv-python
+pandas
+tqdm
+scikit-learn
+protobuf
+h5py
